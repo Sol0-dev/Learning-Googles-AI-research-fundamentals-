@@ -1,6 +1,6 @@
 ## Probabilities
 
-<img width="228" height="42" alt="image" src="https://github.com/user-attachments/assets/ee200b3d-23e5-481a-8403-70a05f7f5751" />(https://colab.research.google.com/github/google-deepmind/ai-foundations/blob/master/course_1/gdm_lab_1_1_create_your_own_probability_distribution.ipynb)
+[<img width="228" height="42" alt="image" src="https://github.com/user-attachments/assets/ee200b3d-23e5-481a-8403-70a05f7f5751" />](https://colab.research.google.com/github/google-deepmind/ai-foundations/blob/master/course_1/gdm_lab_1_1_create_your_own_probability_distribution.ipynb)
 ### Notebook
 
 ### Task edit each word probability base on your preferred answer to know how changing probability affects how the language model responds 
